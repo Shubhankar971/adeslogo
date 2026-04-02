@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A Logo</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #e5e5e5;
+      font-family: 'Times New Roman', serif;
+    }
+
+    .logo {
+      position: relative;
+      width: 200px;
+      height: 200px;
+    }
+
+    /* Circle Border */
+    .circle {
+      width: 100%;
+      height: 100%;
+      border: 6px solid black;
+      border-radius: 50%;
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+
+    /* Letter A */
+    .letter {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 120px;
+      font-weight: bold;
+      color: black;
+      z-index: 1;
+    }
+
+    /* Swoosh Lines */
+    .swoosh {
+      position: absolute;
+      width: 220px;
+      height: 60px;
+      background: black;
+      border-radius: 50%;
+      transform: rotate(-20deg);
+      top: 80px;
+      left: -10px;
+      z-index: 2;
+    }
+
+    .swoosh::before {
+      content: "";
+      position: absolute;
+      width: 220px;
+      height: 60px;
+      background: #e5e5e5;
+      border-radius: 50%;
+      top: -15px;
+      left: 0;
+    }
+
+    /* Second swoosh (thin accent) */
+    .swoosh2 {
+      position: absolute;
+      width: 180px;
+      height: 30px;
+      background: black;
+      border-radius: 50%;
+      transform: rotate(-20deg);
+      top: 95px;
+      left: 10px;
+      z-index: 3;
+    }
+
+    .swoosh2::before {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 30px;
+      background: #e5e5e5;
+      border-radius: 50%;
+      top: -10px;
+      left: 0;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="logo">
+    <div class="circle"></div>
+    <div class="letter">A</div>
+    <div class="swoosh"></div>
+    <div class="swoosh2"></div>
+  </div>
+
+</body>
+</html>
